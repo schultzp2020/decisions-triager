@@ -19,18 +19,18 @@
     "check": "pnpm lint && pnpm format:check && pnpm test"
   },
   "dependencies": {
-    "@earendil-works/pi-ai": "^1.5.0",
+    "@earendil-works/pi-ai": "^1.11.0",
     "cleye": "^2.7.0",
-    "jira.js": "^6.4.0",
-    "typebox": "^1.4.3",
+    "jira.js": "^6.6.0",
+    "typebox": "^1.4.12",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "oxfmt": "^0.76.0",
-    "oxlint": "^1.91.0",
-    "oxlint-tsgolint": "^7.0.2004",
-    "vitest": "^5.1.0"
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=24"
